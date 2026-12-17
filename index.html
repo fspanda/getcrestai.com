@@ -3,58 +3,120 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>크레스트 Crest · 작은 게임을 만듭니다</title>
-<meta name="description" content="크레스트(Crest)는 짧고 가볍게 즐기는 모바일 게임을 만듭니다. 도로감시단: 찰칵 추격전.">
-<link rel="icon" href="img/dorogamsi-icon.png">
-<style>
-  :root{--ink:#23213a;--sub:#6c6a8a;--bg:#fffdf3;--card:#ffffff;--line:#e6e1c8;--acc:#4b3fd1}
-  *{box-sizing:border-box}
-  body{margin:0;font:16px/1.7 system-ui,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
-  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 56px}
-  header h1{font-size:30px;margin:0;letter-spacing:-.5px}
-  header p{margin:4px 0 0;color:var(--sub)}
-  h2{font-size:18px;margin:40px 0 12px}
-  .game{background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden}
-  .game img.hero{display:block;width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover;background:#2c2a55}
-  .game .body{display:flex;gap:16px;padding:16px 18px 18px;align-items:flex-start}
-  .game .icon{width:64px;height:64px;border-radius:14px;flex:none}
-  .game h3{margin:0;font-size:19px}
-  .game p{margin:6px 0 0}
-  .links{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 14px;font-size:15px}
-  a{color:var(--acc)}
-  .soon{color:var(--sub)}
-  footer{margin-top:48px;padding-top:16px;border-top:2px dashed var(--line);color:var(--sub);font-size:14px}
-  .en{color:var(--sub);font-size:15px}
-</style>
+<title>크레스트 Crest Game Studio</title>
+<meta name="description" content="크레스트(Crest Game Studio)가 만드는 게임: 도로감시단: 찰칵 추격전, 막차를 부탁해, 던전 조례.">
+<link rel="canonical" href="https://getcrestai.com/">
+<link rel="alternate" hreflang="ko" href="https://getcrestai.com/">
+<link rel="alternate" hreflang="en" href="https://getcrestai.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://getcrestai.com/">
+<meta name="theme-color" content="#0b0d14">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="크레스트(Crest Game Studio)">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="크레스트 Crest Game Studio">
+<meta property="og:description" content="크레스트(Crest Game Studio)가 만드는 게임: 도로감시단: 찰칵 추격전, 막차를 부탁해, 던전 조례.">
+<meta property="og:url" content="https://getcrestai.com/">
+<meta property="og:image" content="https://getcrestai.com/img/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/galmuri11-subset.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/games.js" defer></script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>크레스트 <span class="en">Crest</span></h1>
-    <p>짧게 한 판, 가볍게 즐기는 모바일 게임을 만듭니다.<br><span class="en">We make small mobile games you can enjoy in a minute.</span></p>
-  </header>
-
-  <h2>게임 · Games</h2>
-  <article class="game">
-    <img class="hero" src="img/dorogamsi-feature.png" alt="도로감시단: 찰칵 추격전 대표 이미지" width="1024" height="500">
-    <div class="body">
-      <img class="icon" src="img/dorogamsi-icon.png" alt="" width="64" height="64">
-      <div>
-        <h3>도로감시단: 찰칵 추격전 <span class="en">Road Watch: Snap Chase</span></h3>
-        <p>암행 순찰차로 난폭 운전 빌런을 쫓아가 카메라로 찰칵! 100스테이지, 빌런 100종의 세로 픽셀 추격 아케이드.</p>
-        <p class="en">Chase reckless-driving villains in an undercover patrol car and snap them. A vertical pixel chase arcade with 100 stages.</p>
-        <div class="links">
-          <span class="soon">Google Play 출시 준비 중 · Coming soon</span>
-          <a href="privacy/dorogamsi/">개인정보처리방침 · Privacy Policy</a>
-        </div>
-      </div>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="24" height="24"><span>크레스트</span><small>Crest Game Studio</small></a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="/#games">게임</a>
+      <a class="hide-s" href="/#studio">소개</a>
+      <a href="/#contact">문의</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-title">순찰차, 막차, 그리고 던전</h1>
+      <p class="sub">크레스트(Crest Game Studio)는 게임을 만들어요. 지금은 밤길을 달리는 게임 둘과 던전 RPG 하나를 만들고 있어요.</p>
+      <div class="cta"><a class="btn primary" href="#games">게임 보기</a><a class="btn ghost" href="#contact">문의하기</a></div>
     </div>
-  </article>
-
-  <h2>문의 · Contact</h2>
-  <p><a href="mailto:crest.ai.contact@gmail.com">crest.ai.contact@gmail.com</a></p>
-
-  <footer>© 2026 크레스트(Crest)</footer>
-</div>
+    <div class="road">
+      <figure><figcaption>도로감시단</figcaption><picture><source srcset="/img/dorogamsi/shot-1.webp" type="image/webp"><img src="/img/dorogamsi/shot-1.jpg" width="540" height="960" alt="도로감시단: 비 오는 고속도로에서 빌런 차를 쫓는 장면" fetchpriority="high" decoding="async"></picture></figure>
+      <figure><figcaption>막차를 부탁해</figcaption><picture><source srcset="/img/makcha/shot-1.webp" type="image/webp"><img src="/img/makcha/shot-1.jpg" width="540" height="960" alt="막차를 부탁해: 정류장에 버스를 세우는 장면" decoding="async"></picture></figure>
+    </div>
+  </div>
+</section>
+<hr class="lane">
+<section class="section" id="games" aria-labelledby="games-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="games-title">게임</h2><p>출시 소식은 각 게임 페이지에서 알려 드려요.</p></div>
+    <ul class="games">
+<li class="game">
+  <a class="art" href="/games/dorogamsi/" tabindex="-1" aria-hidden="true"><picture><source srcset="/img/dorogamsi/feature.webp" type="image/webp"><img src="/img/dorogamsi/feature.png" width="1024" height="500" alt="" class="pixelated" loading="lazy" decoding="async"></picture></a>
+  <div>
+    <span class="status" data-status="dorogamsi"><span class="label">출시 준비 중</span></span>
+    <h3><a href="/games/dorogamsi/">도로감시단: 찰칵 추격전</a></h3>
+    <p class="meta">세로 픽셀 추격 아케이드 · Android</p>
+    <p class="desc">끼어들기, 칼치기, 난폭 과속… 도로 위 빌런을 쫓아가 찍어요. 100스테이지, 빌런 100종.</p>
+    <a class="go" href="/games/dorogamsi/" aria-label="도로감시단: 찰칵 추격전 자세히 보기">자세히 보기 →</a>
+  </div>
+</li>
+<li class="game">
+  <a class="art" href="/games/makcha/" tabindex="-1" aria-hidden="true"><picture><source srcset="/img/makcha/feature.webp" type="image/webp"><img src="/img/makcha/feature.jpg" width="1024" height="500" alt="" loading="lazy" decoding="async"></picture></a>
+  <div>
+    <span class="status" data-status="makcha"><span class="label">출시 준비 중</span></span>
+    <h3><a href="/games/makcha/">막차를 부탁해</a></h3>
+    <p class="meta">세로 버스 운전 게임 · Android</p>
+    <p class="desc">심야 버스를 몰며 정류장마다 승객을 태우고 내려 줘요. 전국 100개 노선, 한 판에 2분.</p>
+    <a class="go" href="/games/makcha/" aria-label="막차를 부탁해 자세히 보기">자세히 보기 →</a>
+  </div>
+</li>
+<li class="game">
+  <a class="art" href="/games/dungeon-bylaws/" tabindex="-1" aria-hidden="true"><picture><source srcset="/img/dungeon-bylaws/feature.webp" type="image/webp"><img src="/img/dungeon-bylaws/feature.png" width="1024" height="500" alt="" class="pixelated" loading="lazy" decoding="async"></picture></a>
+  <div>
+    <span class="status alpha"><span class="label">알파 개발 중</span></span>
+    <h3><a href="/games/dungeon-bylaws/">던전 조례</a></h3>
+    <p class="meta">턴제 던전 RPG · PC (Windows · macOS · Linux)</p>
+    <p class="desc">두 조례를 엮어 전투 규칙을 바꿔요. 14종족, 12직업, 다섯 층마다 보스.</p>
+    <a class="go" href="/games/dungeon-bylaws/" aria-label="던전 조례 자세히 보기">자세히 보기 →</a>
+  </div>
+</li>
+    </ul>
+  </div>
+</section>
+<hr class="lane">
+<section class="section" id="studio" aria-labelledby="studio-title">
+  <div class="wrap studio">
+    <div>
+      <div class="section-head" style="margin-bottom:24px"><h2 id="studio-title">스튜디오</h2></div>
+      <p class="lead">도로감시단과 막차를 부탁해는 Android로, 던전 조례는 PC로 만들고 있어요.</p>
+      <p>새 소식은 각 게임 페이지에 먼저 올려요. 궁금한 점은 메일로 물어봐 주세요.</p>
+    </div>
+    <div class="contact" id="contact">
+      <h2>문의</h2>
+      <p>게임 오류, 제안, 그 밖의 이야기는 메일로 보내 주세요.</p>
+      <a class="btn ghost" href="mailto:crest.ai.contact@gmail.com">crest.ai.contact@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="바닥글 메뉴">
+      <a href="/#games">게임</a>
+      <a href="/credits/">크레딧</a>
+      <a href="mailto:crest.ai.contact@gmail.com">crest.ai.contact@gmail.com</a>
+    </nav>
+    <span class="copy">© 2026 크레스트(Crest Game Studio)</span>
+  </div>
+</footer>
 </body>
 </html>
