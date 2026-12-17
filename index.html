@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>크레스트 Crest · 작은 게임을 만듭니다</title>
+<meta name="description" content="크레스트(Crest)는 짧고 가볍게 즐기는 모바일 게임을 만듭니다. 도로감시단: 찰칵 추격전.">
+<link rel="icon" href="img/dorogamsi-icon.png">
+<style>
+  :root{--ink:#23213a;--sub:#6c6a8a;--bg:#fffdf3;--card:#ffffff;--line:#e6e1c8;--acc:#4b3fd1}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.7 system-ui,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 56px}
+  header h1{font-size:30px;margin:0;letter-spacing:-.5px}
+  header p{margin:4px 0 0;color:var(--sub)}
+  h2{font-size:18px;margin:40px 0 12px}
+  .game{background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+  .game img.hero{display:block;width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover;background:#2c2a55}
+  .game .body{display:flex;gap:16px;padding:16px 18px 18px;align-items:flex-start}
+  .game .icon{width:64px;height:64px;border-radius:14px;flex:none}
+  .game h3{margin:0;font-size:19px}
+  .game p{margin:6px 0 0}
+  .links{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 14px;font-size:15px}
+  a{color:var(--acc)}
+  .soon{color:var(--sub)}
+  footer{margin-top:48px;padding-top:16px;border-top:2px dashed var(--line);color:var(--sub);font-size:14px}
+  .en{color:var(--sub);font-size:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>크레스트 <span class="en">Crest</span></h1>
+    <p>짧게 한 판, 가볍게 즐기는 모바일 게임을 만듭니다.<br><span class="en">We make small mobile games you can enjoy in a minute.</span></p>
+  </header>
+
+  <h2>게임 · Games</h2>
+  <article class="game">
+    <img class="hero" src="img/dorogamsi-feature.png" alt="도로감시단: 찰칵 추격전 대표 이미지" width="1024" height="500">
+    <div class="body">
+      <img class="icon" src="img/dorogamsi-icon.png" alt="" width="64" height="64">
+      <div>
+        <h3>도로감시단: 찰칵 추격전 <span class="en">Road Watch: Snap Chase</span></h3>
+        <p>암행 순찰차로 난폭 운전 빌런을 쫓아가 카메라로 찰칵! 100스테이지, 빌런 100종의 세로 픽셀 추격 아케이드.</p>
+        <p class="en">Chase reckless-driving villains in an undercover patrol car and snap them. A vertical pixel chase arcade with 100 stages.</p>
+        <div class="links">
+          <span class="soon">Google Play 출시 준비 중 · Coming soon</span>
+          <a href="privacy/dorogamsi/">개인정보처리방침 · Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <h2>문의 · Contact</h2>
+  <p><a href="mailto:crest.ai.contact@gmail.com">crest.ai.contact@gmail.com</a></p>
+
+  <footer>© 2026 크레스트(Crest)</footer>
+</div>
+</body>
+</html>
