@@ -46,3 +46,35 @@ window.CREST_GAMES = {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply);
   else apply();
 })();
+
+/* 게임 페이지의 「메일 주소 복사」 버튼. 메일 앱이 없는 PC에서도 주소를 가져갈 수 있게 해요. */
+(function () {
+  var en = (document.documentElement.lang || "").indexOf("en") === 0;
+  var T = en
+    ? { copy: "Copy email address", done: "Copied", fail: "Please copy the address above" }
+    : { copy: "메일 주소 복사", done: "복사했습니다", fail: "위 주소를 직접 복사해 주세요" };
+
+  function apply() {
+    document.querySelectorAll("[data-copy-mail]").forEach(function (box) {
+      var b = document.createElement("button");
+      var timer;
+      b.type = "button";
+      b.className = "btn ghost";
+      b.textContent = T.copy;
+      b.setAttribute("aria-live", "polite");
+      function show(text) {
+        b.textContent = text;
+        clearTimeout(timer);
+        timer = setTimeout(function () { b.textContent = T.copy; }, 2500);
+      }
+      b.addEventListener("click", function () {
+        if (!navigator.clipboard) { show(T.fail); return; }
+        navigator.clipboard.writeText(box.getAttribute("data-copy-mail"))
+          .then(function () { show(T.done); }, function () { show(T.fail); });
+      });
+      box.appendChild(b);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply);
+  else apply();
+})();

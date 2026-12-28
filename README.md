@@ -11,7 +11,7 @@
 
 ## 게임을 추가하려면
 1. 그림을 `img/<게임 id>/`에 넣어요. WebP와 PNG(또는 JPG)를 같이 둬요. 휴대폰 스크린샷은 540×960이 알맞아요.
-2. `games/<기존 게임>/index.html`을 복사해 `games/<게임 id>/index.html`을 만들고 글과 그림을 바꿔요. 영어는 `en/games/<게임 id>/index.html`이에요.
+2. `games/<기존 게임>/index.html`을 복사해 `games/<게임 id>/index.html`을 만들고 글과 그림을 바꿔요. 「이 게임 문의하기」 버튼의 메일 제목에 든 게임 이름도 같이 바꿔요. 영어는 `en/games/<게임 id>/index.html`이에요.
 3. `index.html`과 `en/index.html`의 게임 목록(`<ul class="cards">`)에 카드 하나를 추가해요.
 4. 스토어에 올라갈 게임이면 `assets/games.js`에 한 줄을 추가해요.
 5. 링크 공유용 그림(1200×630)은 `img/og/<게임 id>.png`로 넣어요.

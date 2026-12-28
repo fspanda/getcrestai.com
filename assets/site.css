@@ -178,6 +178,10 @@ a:hover{color:var(--amber);text-decoration-color:var(--amber)}
 .fine{font-size:14px;color:var(--muted)}
 .info{display:grid;gap:12px;font-size:15px;color:var(--text-2)}
 .info p{margin:0}
+.ask{margin-bottom:12px}
+.ask .addr{color:var(--text);user-select:all}
+.ask-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.ask-btns button{cursor:pointer}
 
 /* 문서 (크레딧, 404) */
 .doc{max-width:760px;padding-top:40px;padding-bottom:24px}
